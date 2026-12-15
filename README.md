@@ -6,12 +6,12 @@ I'm a Digital Technology Innovation student interested in how technology works b
 
 I enjoy exploring different areas of IT, building practical projects, troubleshooting systems, and continuously learning new technologies.
 
-- 🎓 Studying Digital Technology Innovation
-- 🌐 Interested in Computer Networking & IT Infrastructure
-- 💻 Building projects with Python and web technologies
-- 🖥️ Exploring Linux, system administration, and cloud technologies
-- 📡 Currently studying CCNA networking fundamentals
-- 🔭 Working on network monitoring and automation projects
+-  Studying Digital Technology Innovation
+-  Interested in Computer Networking & IT Infrastructure
+- Building projects with Python and web technologies
+-  Exploring Linux, system administration, and cloud technologies
+-  Currently studying CCNA networking fundamentals
+-  Working on network monitoring and automation projects
 
 ---
 
