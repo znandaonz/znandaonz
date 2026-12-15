@@ -1,4 +1,4 @@
-# Hey, I'm Zwe Nanda 👋
+# Hey, I'm Delson
 
 ### Hybrid Technology Enthusiast | Networking • Infrastructure • Software
 
