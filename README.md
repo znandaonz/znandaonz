@@ -1,4 +1,4 @@
-# Hey, I'm Delson 👋
+# Hey, I'm Delson 
 
 **Digital Technology Innovation Student | Networking • Infrastructure • Software**
 
@@ -6,11 +6,11 @@ I'm interested in how technology works behind the scenes — from computer netwo
 
 I enjoy building practical projects, troubleshooting systems, and learning how different parts of IT work together.
 
-- 🎓 Studying Digital Technology Innovation
-- 🌐 Interested in networking and IT infrastructure
-- 💻 Building projects with Python and web technologies
-- 📡 Currently studying CCNA fundamentals
-- 🐧 Exploring Linux, system administration, and cloud technologies
+- Studying Digital Technology Innovation
+- Interested in networking and IT infrastructure
+- Building projects with Python and web technologies
+- Currently studying CCNA fundamentals
+- Exploring Linux, system administration, and cloud technologies
 
 ---
 
@@ -52,6 +52,7 @@ A network monitoring application with a Flask backend and React dashboard.
 A Python project for IP monitoring and threat intelligence integration.
 
 `Python` `psutil` `AbuseIPDB API`
+
 ---
 
 ### `$ currently-learning`
