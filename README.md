@@ -63,7 +63,7 @@ A Python project for IP monitoring and threat intelligence integration.
 - Backend development, REST APIs, and databases
 - Cloud infrastructure and deployment
 
-### ⚠️ `$ project-notice`
+### `$ project-notice`
 
 Most of my projects are **AI-assisted learning projects** built for educational purposes, experimentation, and personal skill development.
 
