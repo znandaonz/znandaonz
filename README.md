@@ -63,6 +63,20 @@ A Python project for IP monitoring and threat intelligence integration.
 - Backend development, REST APIs, and databases
 - Cloud infrastructure and deployment
 
+### ⚠️ `$ project-notice`
+
+Most of my projects are **AI-assisted learning projects** built for educational purposes, experimentation, and personal skill development.
+
+I use AI tools as part of my development process to explore ideas, understand concepts, and build practical solutions while improving my technical skills.
+
+**Please note:**
+- Projects are primarily for learning and experimentation.
+- AI tools may assist with code generation, debugging, and development.
+- Projects are not intended for production or commercial use.
+- Code may contain bugs, limitations, or unverified implementations.
+
+I'm continuously learning, reviewing, testing, and improving my work.
+
 ---
 
 ### `$ connect`
