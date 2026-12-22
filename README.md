@@ -4,7 +4,7 @@
 
 IT student interested in networking, Linux, servers, and system monitoring.
 
-I like experimenting with technology, building random projects, and learning how things work behind the scenes.
+I like experimenting with technology, building things, and learning how stuff works behind the scenes.
 
 ### `01 / TECH STACK`
 
@@ -24,23 +24,22 @@ I like experimenting with technology, building random projects, and learning how
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### `02 / PROJECTS`
-
-- **NetPulse** – Network monitoring dashboard.
-- **NetVault** – Network device backup and monitoring tool.
-- **SystemGuard** – System monitoring Telegram bot.
-- **GoChat** – Real-time chat application.
-- **QR-Studio** – QR code generator.
-- **TaskDriftV2** – Task management app.
-- **Python IP Watcher** – IP monitoring project.
-
-### `03 / CURRENTLY LEARNING`
+### `02 / CURRENTLY LEARNING`
 
 - CCNA & Networking
 - Linux Administration
 - Python Automation
 - Docker & Virtualization
 - System Monitoring
+
+### `03 / DEVELOPMENT ENVIRONMENT`
+
+```bash
+OS      : Windows / Linux
+EDITOR  : VS Code
+SHELL   : PowerShell / Linux Terminal
+STATUS  : Always Learning
+```
 
 ### `04 / FIND ME`
 
