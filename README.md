@@ -1,88 +1,116 @@
-# Hey, I'm Delson 
+# `delson@workstation:~$ whoami`
 
-**Digital Technology Innovation Student | Networking • Infrastructure • Software**
+**Delson**  
+`Network Engineering` · `IT Infrastructure` · `Systems & Automation`
 
-I'm interested in how technology works behind the scenes — from computer networks and operating systems to backend development and cloud infrastructure.
+Digital Technology Innovation student focused on network engineering, infrastructure, and system administration.
 
-I enjoy building practical projects, troubleshooting systems, and learning how different parts of IT work together.
-
-- Studying Digital Technology Innovation
-- Interested in networking and IT infrastructure
-- Building projects with Python and web technologies
-- Currently studying CCNA fundamentals
-- Exploring Linux, system administration, and cloud technologies
+```bash
+$ cat /etc/focus
+Network Engineering
+Network Infrastructure
+Linux & System Administration
+Python & Network Automation
+Backend & Distributed Systems
+Cloud & Virtualization
+```
 
 ---
 
-### `$ tech-stack`
-
-**Languages & Development**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+### `01 / TECHNICAL STACK`
 
 **Networking & Infrastructure**
 
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
-**Database & Tools**
+**Programming & Backend**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
----
+**Databases & DevOps**
 
-### `$ featured-projects`
-
-**📡 NetPulse — Network Monitoring Dashboard**
-
-A network monitoring application with a Flask backend and React dashboard.
-
-`Python` `Flask` `React` `JavaScript`
-
-**🛡️ Python IP Watcher**
-
-A Python project for IP monitoring and threat intelligence integration.
-
-`Python` `psutil` `AbuseIPDB API`
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
 
 ---
 
-### `$ currently-learning`
+### `02 / PROJECTS`
 
-- CCNA — Networking fundamentals, routing, switching, and IP connectivity
-- Linux & Windows system administration
-- Python scripting and network automation
-- Backend development, REST APIs, and databases
-- Cloud infrastructure and deployment
-
-### `$ project-notice`
-
-Most of my projects are **AI-assisted learning projects** built for educational purposes, experimentation, and personal skill development.
-
-I use AI tools as part of my development process to explore ideas, understand concepts, and build practical solutions while improving my technical skills.
-
-**Please note:**
-- Projects are primarily for learning and experimentation.
-- AI tools may assist with code generation, debugging, and development.
-- Projects are not intended for production or commercial use.
-- Code may contain bugs, limitations, or unverified implementations.
-
-I'm continuously learning, reviewing, testing, and improving my work.
+| Project | Description | Technologies |
+|---|---|---|
+| **NetVault** | NOC tool for device inventory, automated configuration backups and health alerts. | TypeScript |
+| **NetPulse** | Network monitoring dashboard with backend and frontend integration. | Python, Flask, React |
+| **GoChat** | Real-time messaging application using WebSockets. | Go, React, PostgreSQL |
+| **QR-Studio** | Customizable QR code generator. | Python, Flask, HTML, CSS, JS |
+| **TaskDriftV2** | Task management with subtasks, recurring tasks and calendar views. | React, TypeScript, Vite |
+| **Python IP Watcher** | IP monitoring and threat intelligence integration. | Python, psutil, AbuseIPDB |
 
 ---
 
-### `$ connect`
+### `03 / CURRENTLY LEARNING`
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/znandaonz)
+```yaml
+networking:
+  - CCNA
+  - Routing & Switching
+  - IP Connectivity
+  - Network Troubleshooting
 
-*Always learning, experimenting, and building.*
+systems:
+  - Linux Administration
+  - Windows Administration
+  - Virtualization
 
-`while(alive) { learn(); build(); improve(); }`
+automation:
+  - Python Scripting
+  - Network Automation
+  - REST APIs
+
+infrastructure:
+  - Cloud Computing
+  - Distributed Systems
+  - Database Management
+```
+
+---
+
+### `04 / DEVELOPMENT ENVIRONMENT`
+
+```bash
+OS          : Windows / Linux
+EDITOR      : VS Code
+SHELL       : PowerShell / Linux Terminal
+VERSIONING  : Git & GitHub
+FOCUS       : Network Engineering & Infrastructure
+STATUS      : Always Learning
+```
+
+---
+
+### `05 / DISCLAIMER`
+
+Projects are AI-assisted learning and experimentation. Implementations are continuously reviewed, tested, and improved.
+
+---
+
+### `06 / CONNECT`
+
+[![GitHub](https://img.shields.io/badge/GitHub-znandaonz-181717?style=for-the-badge&logo=github)](https://github.com/znandaonz)
+
+```bash
+delson@workstation:~$ _
+```
+
+`[ SYSTEM ONLINE ]` · `LEARN | BUILD | TROUBLESHOOT | IMPROVE`
