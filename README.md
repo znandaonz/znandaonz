@@ -1,7 +1,5 @@
 # `delson@workstation:~$ whoami`
 
-**Hey, I'm Delson 👋**
-
 IT student interested in networking, Linux, servers, and system monitoring.
 
 I like experimenting with technology, building things, and learning how stuff works behind the scenes.
